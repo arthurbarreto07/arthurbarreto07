@@ -1,36 +1,36 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./hero-light.svg">
-  <img alt="Arthur Barreto · AI Engineer in training" src="./hero-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./cover-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./cover-light.svg">
+  <img alt="Arthur Barreto · AI Engineering · Computer Science, UFVJM" src="./cover-dark.svg" width="100%">
 </picture>
 
 <p align="right"><a href="https://github.com/arthurbarreto07">Português</a> · <b>English</b></p>
 
-**Computer Science** student at **UFVJM** (Brazil), building my path as an **AI Engineer**.
+**Computer Science** student at **UFVJM** (Brazil), training to become an **AI Engineer**.
 
-I like turning a real business problem into working software: I define what the system has to do, its rules and flow, build it with AI-assisted development tools (Claude Code) and validate the result until it is shipped and in use.
+My focus is **LLM-powered applications**: LLM integration, **AI agents**, prompt engineering and **workflow automation** applied to real products such as CRMs, lead prospecting and WhatsApp customer service. I work from the business problem to the product in production: product discovery, business rules, flow design, validation and deploy.
 
-**Now:** looking for an internship in software development / applied AI.
+**Now:** open to internships in AI Engineering / Software Development.
 
-### Tools
+### Stack
 
 | | |
 |---|---|
-| **AI** | Claude Code · LLMs (Anthropic, OpenAI, Groq) · AI agents · Vercel AI SDK |
-| **Project stack** | Next.js · React · TypeScript · Node.js · Tailwind CSS |
-| **Data** | Supabase · PostgreSQL · Redis |
-| **Integrations** | WhatsApp (WAHA) · webhooks · REST APIs |
-| **Deploy** | Vercel · Cloudflare · Docker |
-| **Foundations** | Programming logic · C · Python |
-| **Version control** | Git · GitHub |
+| **AI** | LLM integration (Anthropic · OpenAI · Groq) · AI agents · prompt engineering · Vercel AI SDK |
+| **Frontend** | Next.js · React · TypeScript · Tailwind CSS |
+| **Backend** | Node.js · REST APIs · webhooks · background workers |
+| **Data** | Supabase · PostgreSQL · Row Level Security · Redis |
+| **Integrations** | WhatsApp (WAHA) · OAuth · e-mail providers |
+| **Infra** | Docker · Vercel · Cloudflare · VPS |
+| **Fundamentals** | Programming logic · C · Python · Git |
 
 ### Selected work
 
 | | |
 |---|---|
-| **[Azyon CRM](https://github.com/arthurbarreto07/azyon-crm-showcase)**<br>AI sales CRM for WhatsApp built for an AI agency: inbox, agents that answer and qualify leads, pipelines, prospecting and finance.<br><sub>`Next.js` `Supabase` `AI` `WhatsApp` `Docker`</sub> | **[FitStudio](https://github.com/arthurbarreto07/fitstudio-showcase)**<br>Management for fitness studios: students book classes seeing real availability and the owner tracks the day, members and renewals.<br><sub>`Node.js` `Express` `PostgreSQL` `JWT`</sub> |
-| **[Nexus CRM](https://github.com/arthurbarreto07/nexus-crm-showcase)**<br>Prospecting CRM: finds businesses on the map, writes the outreach with AI and talks on WhatsApp until the deal.<br><sub>`React` `Supabase` `Groq` `WhatsApp`</sub> | **[Open source contribution](https://github.com/melgarafael/DeskcommCRM/pull/3933)**<br>Cold Call feature for DeskcommCRM, an open source AI CRM. Pull request merged into the official project.<br><sub>`open source` `merged PR`</sub> |
+| **[Azyon CRM](https://github.com/arthurbarreto07/azyon-crm-showcase)**<br>Multi-tenant sales CRM for WhatsApp built for an AI agency: inbox, AI agents that answer and qualify leads, pipelines, prospecting and finance.<br><sub>`Next.js` `Supabase` `AI agents` `WhatsApp` `Docker`</sub> | **[FitStudio](https://github.com/arthurbarreto07/fitstudio-showcase)**<br>Platform for fitness studios: class booking with real seat availability enforced in the database, plan control and an admin dashboard.<br><sub>`Node.js` `Express` `PostgreSQL` `JWT`</sub> |
+| **[Nexus CRM](https://github.com/arthurbarreto07/nexus-crm-showcase)**<br>Prospecting CRM: map-based lead sourcing, LLM-generated outreach and WhatsApp conversations through to the deal.<br><sub>`React` `Supabase` `Groq` `WhatsApp`</sub> | **[Open source](https://github.com/melgarafael/DeskcommCRM/pull/3933)**<br>Cold Call feature for DeskcommCRM, an open source AI CRM. Pull request merged into the official project.<br><sub>`open source` `merged PR`</sub> |
 
-### Find me
+### Contact
 
-[LinkedIn](https://www.linkedin.com/in/arthurbasa) · Teófilo Otoni, MG, Brazil
+[LinkedIn](https://www.linkedin.com/in/arthurbasa)
