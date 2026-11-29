@@ -8,7 +8,7 @@
 
 Estudante de **Ciência da Computação na UFVJM**, em formação como **AI Engineer**.
 
-Meu foco são **LLM-powered applications**: LLM integration, **AI agents**, prompt engineering e **workflow automation** aplicados a produtos reais, como CRMs, prospecção e atendimento via WhatsApp. Trabalho do problema de negócio ao produto em produção: product discovery, regras de negócio, design do fluxo, validação e deploy.
+Construo **LLM-powered applications** e produtos de software de ponta a ponta, para qualquer domínio: LLM integration, **AI agents**, prompt engineering, **workflow automation** e aplicações web full-stack. Trabalho do problema ao produto em produção: product discovery, regras de negócio, design do fluxo, validação e deploy.
 
 **Agora:** aberto a estágio em AI Engineering / Software Development.
 

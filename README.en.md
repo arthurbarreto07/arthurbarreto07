@@ -8,7 +8,7 @@
 
 **Computer Science** student at **UFVJM** (Brazil), training to become an **AI Engineer**.
 
-My focus is **LLM-powered applications**: LLM integration, **AI agents**, prompt engineering and **workflow automation** applied to real products such as CRMs, lead prospecting and WhatsApp customer service. I work from the business problem to the product in production: product discovery, business rules, flow design, validation and deploy.
+I build **LLM-powered applications** and end-to-end software products for any domain: LLM integration, **AI agents**, prompt engineering, **workflow automation** and full-stack web apps. I work from the problem to the product in production: product discovery, business rules, flow design, validation and deploy.
 
 **Now:** open to internships in AI Engineering / Software Development.
 
