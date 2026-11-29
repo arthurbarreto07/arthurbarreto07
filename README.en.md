@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cover-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./cover-light.svg">
-  <img alt="Arthur Barreto · AI Engineering · Computer Science, UFVJM" src="./cover-dark.svg" width="100%">
+  <img alt="Arthur Barreto · AI Engineering · Ciência da Computação, UFVJM" src="./cover-dark.svg" width="100%">
 </picture>
 
 <p align="right"><a href="https://github.com/arthurbarreto07">Português</a> · <b>English</b></p>
