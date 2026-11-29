@@ -4,7 +4,7 @@
   <img alt="Arthur Barreto · AI Engineer em formação" src="./banner.svg" width="100%">
 </picture>
 
-<p align="right"><b>Português</b> · <a href="./README.en.md">English</a></p>
+<p align="right"><b>Português</b> · <a href="https://github.com/arthurbarreto07/arthurbarreto07/blob/main/README.en.md">English</a></p>
 
 Estudante de **Ciência da Computação na UFVJM**, construindo meu caminho como **AI Engineer**.
 

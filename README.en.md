@@ -4,7 +4,7 @@
   <img alt="Arthur Barreto · AI Engineer in training" src="./banner.svg" width="100%">
 </picture>
 
-<p align="right"><a href="./README.md">Português</a> · <b>English</b></p>
+<p align="right"><a href="https://github.com/arthurbarreto07">Português</a> · <b>English</b></p>
 
 **Computer Science** student at **UFVJM** (Brazil), building my path as an **AI Engineer**.
 
