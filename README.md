@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./banner.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
-  <img alt="Arthur Barreto · AI Engineer em formação" src="./banner.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg">
+  <img alt="Arthur Barreto · AI Engineer em formação" src="./header-dark.svg" width="100%">
 </picture>
 
 <p align="right"><b>Português</b> · <a href="https://github.com/arthurbarreto07/arthurbarreto07/blob/main/README.en.md">English</a></p>

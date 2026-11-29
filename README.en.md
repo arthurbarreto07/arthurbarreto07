@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./banner.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
-  <img alt="Arthur Barreto · AI Engineer in training" src="./banner.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg">
+  <img alt="Arthur Barreto · AI Engineer in training" src="./header-dark.svg" width="100%">
 </picture>
 
 <p align="right"><a href="https://github.com/arthurbarreto07">Português</a> · <b>English</b></p>
