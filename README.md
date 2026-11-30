@@ -33,4 +33,5 @@ Construo **LLM-powered applications** e produtos de software de ponta a ponta, p
 
 ### Contato
 
-[LinkedIn](https://www.linkedin.com/in/arthurbasa)
+<a href="https://www.linkedin.com/in/arthurbasa"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white"></a>
+<a href="mailto:arthuraloisiobsa@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
