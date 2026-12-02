@@ -19,17 +19,17 @@ I build **LLM-powered applications** and end-to-end software products for any do
 ### Selected work
 
 <p>
-<a href="https://github.com/arthurbarreto07/azyon-crm-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/card-azyon-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/card-azyon-en-light.svg"><img alt="Azyon CRM" src="./sections/card-azyon-en-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/arthurbarreto07/fitstudio-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/card-fitstudio-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/card-fitstudio-en-light.svg"><img alt="FitStudio" src="./sections/card-fitstudio-en-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/arthurbarreto07/azyon-crm-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-azyon-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-azyon-en-light.svg"><img alt="Azyon CRM" src="./sections/work-azyon-en-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/arthurbarreto07/fitstudio-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-fitstudio-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-fitstudio-en-light.svg"><img alt="FitStudio" src="./sections/work-fitstudio-en-dark.svg" width="49%"></picture></a>
 </p>
 <p>
-<a href="https://github.com/arthurbarreto07/nexus-crm-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/card-nexus-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/card-nexus-en-light.svg"><img alt="Nexus CRM" src="./sections/card-nexus-en-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/melgarafael/DeskcommCRM/pull/3933"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/card-oss-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/card-oss-en-light.svg"><img alt="Open source: Cold Call no DeskcommCRM" src="./sections/card-oss-en-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/arthurbarreto07/nexus-crm-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-nexus-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-nexus-en-light.svg"><img alt="Nexus CRM" src="./sections/work-nexus-en-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/melgarafael/DeskcommCRM/pull/3933"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-oss-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-oss-en-light.svg"><img alt="Open source: Cold Call no DeskcommCRM" src="./sections/work-oss-en-dark.svg" width="49%"></picture></a>
 </p>
 
 ### Contact
 
 <p>
-<a href="https://www.linkedin.com/in/arthurbasa"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/contact-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/contact-linkedin-light.svg"><img alt="LinkedIn" src="./sections/contact-linkedin-dark.svg" width="49%"></picture></a>
-<a href="mailto:arthuraloisiobsa@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/contact-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/contact-email-light.svg"><img alt="Email" src="./sections/contact-email-dark.svg" width="49%"></picture></a>
+<a href="https://www.linkedin.com/in/arthurbasa"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/reach-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/reach-linkedin-light.svg"><img alt="LinkedIn" src="./sections/reach-linkedin-dark.svg" width="49%"></picture></a>
+<a href="mailto:arthuraloisiobsa@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/reach-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/reach-email-light.svg"><img alt="Email" src="./sections/reach-email-dark.svg" width="49%"></picture></a>
 </p>
