@@ -29,5 +29,7 @@ I build **LLM-powered applications** and end-to-end software products for any do
 
 ### Contact
 
-<a href="https://www.linkedin.com/in/arthurbasa"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white"></a>
-<a href="mailto:arthuraloisiobsa@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<p>
+<a href="https://www.linkedin.com/in/arthurbasa"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/contact-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/contact-linkedin-light.svg"><img alt="LinkedIn" src="./sections/contact-linkedin-dark.svg" width="49%"></picture></a>
+<a href="mailto:arthuraloisiobsa@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/contact-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/contact-email-light.svg"><img alt="Email" src="./sections/contact-email-dark.svg" width="49%"></picture></a>
+</p>
