@@ -14,22 +14,18 @@ Construo **LLM-powered applications** e produtos de software de ponta a ponta, p
 
 ### Stack
 
-| | |
-|---|---|
-| **AI** | LLM integration (Anthropic · OpenAI · Groq) · AI agents · prompt engineering · Vercel AI SDK |
-| **Frontend** | Next.js · React · TypeScript · Tailwind CSS |
-| **Backend** | Node.js · REST APIs · webhooks · background workers |
-| **Data** | Supabase · PostgreSQL · Row Level Security · Redis |
-| **Integrations** | WhatsApp (WAHA) · OAuth · e-mail providers |
-| **Infra** | Docker · Vercel · Cloudflare · VPS |
-| **Fundamentals** | Lógica de programação · C · Python · Git |
+<picture><source media="(prefers-color-scheme: dark)" srcset="./sections/stack-pt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/stack-pt-light.svg"><img alt="Stack" src="./sections/stack-pt-dark.svg" width="100%"></picture>
 
-### Selected work
+### Projetos em destaque
 
-| | |
-|---|---|
-| **[Azyon CRM](https://github.com/arthurbarreto07/azyon-crm-showcase)**<br>Sales CRM multi-tenant para WhatsApp feito para uma agência de IA: inbox, AI agents que atendem e qualificam leads, pipelines, prospecção e financeiro.<br><sub>`Next.js` `Supabase` `AI agents` `WhatsApp` `Docker`</sub> | **[FitStudio](https://github.com/arthurbarreto07/fitstudio-showcase)**<br>Plataforma para studios fitness: agendamento com vaga real resolvida no banco, controle de plano e painel do studio.<br><sub>`Node.js` `Express` `PostgreSQL` `JWT`</sub> |
-| **[Nexus CRM](https://github.com/arthurbarreto07/nexus-crm-showcase)**<br>CRM de prospecção: lead sourcing por mapa, outreach gerado por LLM e conversa pelo WhatsApp até o contrato.<br><sub>`React` `Supabase` `Groq` `WhatsApp`</sub> | **[Open source](https://github.com/melgarafael/DeskcommCRM/pull/3933)**<br>Feature de Cold Call no DeskcommCRM, um CRM open source com IA. Pull request merged no projeto oficial.<br><sub>`open source` `merged PR`</sub> |
+<p>
+<a href="https://github.com/arthurbarreto07/azyon-crm-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/card-azyon-pt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/card-azyon-pt-light.svg"><img alt="Azyon CRM" src="./sections/card-azyon-pt-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/arthurbarreto07/fitstudio-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/card-fitstudio-pt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/card-fitstudio-pt-light.svg"><img alt="FitStudio" src="./sections/card-fitstudio-pt-dark.svg" width="49%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/arthurbarreto07/nexus-crm-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/card-nexus-pt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/card-nexus-pt-light.svg"><img alt="Nexus CRM" src="./sections/card-nexus-pt-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/melgarafael/DeskcommCRM/pull/3933"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/card-oss-pt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/card-oss-pt-light.svg"><img alt="Open source: Cold Call no DeskcommCRM" src="./sections/card-oss-pt-dark.svg" width="49%"></picture></a>
+</p>
 
 ### Contato
 
