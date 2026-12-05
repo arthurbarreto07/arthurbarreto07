@@ -24,12 +24,12 @@ Construo **LLM-powered applications** e produtos de software de ponta a ponta, p
 </p>
 <p>
 <a href="https://github.com/arthurbarreto07/nexus-crm-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-nexus-pt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-nexus-pt-light.svg"><img alt="Nexus CRM" src="./sections/work-nexus-pt-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/melgarafael/DeskcommCRM/pull/3933"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-oss-pt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-oss-pt-light.svg"><img alt="Open source: Cold Call no DeskcommCRM" src="./sections/work-oss-pt-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/melgarafael/DeskcommCRM/pull/3933"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-deskcomm-pt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-deskcomm-pt-light.svg"><img alt="DeskcommCRM" src="./sections/work-deskcomm-pt-dark.svg" width="49%"></picture></a>
 </p>
 
 ### Contato
 
 <p>
-<a href="https://www.linkedin.com/in/arthurbasa"><img alt="LinkedIn" title="LinkedIn" src="./sections/icon-linkedin.svg" width="40" height="40"></a>&nbsp;&nbsp;
-<a href="mailto:arthuraloisiobsa@gmail.com"><img alt="E-mail" title="E-mail" src="./sections/icon-email.svg" width="40" height="40"></a>
+<a href="https://www.linkedin.com/in/arthurbasa"><img alt="LinkedIn" title="LinkedIn" src="./sections/icon-linkedin.svg" width="60" height="60"></a>&nbsp;&nbsp;
+<a href="mailto:arthuraloisiobsa@gmail.com"><img alt="E-mail" title="E-mail" src="./sections/icon-email.svg" width="60" height="60"></a>
 </p>
