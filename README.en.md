@@ -30,6 +30,6 @@ I build **LLM-powered applications** and end-to-end software products for any do
 ### Contact
 
 <p>
-<a href="https://www.linkedin.com/in/arthurbasa"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/reach-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/reach-linkedin-light.svg"><img alt="LinkedIn" src="./sections/reach-linkedin-dark.svg" width="49%"></picture></a>
-<a href="mailto:arthuraloisiobsa@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/reach-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/reach-email-light.svg"><img alt="Email" src="./sections/reach-email-dark.svg" width="49%"></picture></a>
+<a href="https://www.linkedin.com/in/arthurbasa"><img alt="LinkedIn" title="LinkedIn" src="./sections/icon-linkedin.svg" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="mailto:arthuraloisiobsa@gmail.com"><img alt="E-mail" title="E-mail" src="./sections/icon-email.svg" width="40" height="40"></a>
 </p>
