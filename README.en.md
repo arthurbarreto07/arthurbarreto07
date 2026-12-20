@@ -19,6 +19,9 @@ I build **LLM-powered applications** and end-to-end software products for any do
 ### Selected work
 
 <p>
+<a href="https://github.com/arthurbarreto07/NexusCLI"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-nexuscli-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-nexuscli-en-light.svg"><img alt="NexusCLI" src="./sections/work-nexuscli-en-dark.svg" width="98.6%"></picture></a>
+</p>
+<p>
 <a href="https://github.com/arthurbarreto07/azyon-crm-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-azyon-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-azyon-en-light.svg"><img alt="Azyon CRM" src="./sections/work-azyon-en-dark.svg" width="49%"></picture></a>
 <a href="https://github.com/arthurbarreto07/fitstudio-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-fitstudio-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-fitstudio-en-light.svg"><img alt="FitStudio" src="./sections/work-fitstudio-en-dark.svg" width="49%"></picture></a>
 </p>

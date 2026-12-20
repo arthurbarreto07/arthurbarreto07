@@ -19,6 +19,9 @@ Construo **LLM-powered applications** e produtos de software de ponta a ponta, p
 ### Projetos em destaque
 
 <p>
+<a href="https://github.com/arthurbarreto07/NexusCLI"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-nexuscli-pt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-nexuscli-pt-light.svg"><img alt="NexusCLI" src="./sections/work-nexuscli-pt-dark.svg" width="98.6%"></picture></a>
+</p>
+<p>
 <a href="https://github.com/arthurbarreto07/azyon-crm-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-azyon-pt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-azyon-pt-light.svg"><img alt="Azyon CRM" src="./sections/work-azyon-pt-dark.svg" width="49%"></picture></a>
 <a href="https://github.com/arthurbarreto07/fitstudio-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="./sections/work-fitstudio-pt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./sections/work-fitstudio-pt-light.svg"><img alt="FitStudio" src="./sections/work-fitstudio-pt-dark.svg" width="49%"></picture></a>
 </p>
